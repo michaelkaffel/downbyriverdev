@@ -13,7 +13,7 @@ Plain HTML + CSS + vanilla JS. No framework, no build step, no `package.json`.
 - **Local path:** `~/Documents/vs-code-repos/downbyriverdev`
 - **Hosting:** Cloudflare Pages (migrated off Netlify after hitting its 100GB/month bandwidth cap, which hard-pauses the site). Deploys auto-trigger on push to `main`, live in ~30s.
 - **DNS:** Cloudflare
-- **Email:** `michael@downbyriverdev.com` forwards to Gmail via Cloudflare Email Routing
+- **Email:** `mk@downbyriverdev.com` forwards to Gmail via Cloudflare Email Routing
 - **Do not migrate to Vercel** — Hobby tier has the same 100GB cap *and* prohibits commercial use. Re-check ToS/pricing before revisiting this.
 
 ## File Structure

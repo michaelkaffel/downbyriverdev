@@ -5,9 +5,9 @@
     <!-- Primary Meta -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Down By The River Dev — Web Developer in Port Angeles, WA</title>
+    <title>Down By The River Dev — Web Designer &amp; Developer in Port Angeles, WA</title>
     <meta name="description"
-        content="Affordable custom websites for small businesses in Port Angeles, WA. Built right and maintained for you. Free consultation." />
+        content="Website design, development, branding and copywriting for small businesses in Port Angeles, WA. One-time cost, no monthly fees. Free consultation." />
     <meta name="author" content="Michael Kaffel" />
     <link rel="canonical" href="https://downbyriverdev.com/" />
 
@@ -16,9 +16,9 @@
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://downbyriverdev.com/" />
     <meta property="og:site_name" content="Down By The River Development" />
-    <meta property="og:title" content="Down By The River Development — Freelance Web Design for Small Businesses" />
+    <meta property="og:title" content="Down By The River Development — Web Design, Development &amp; Branding for Small Businesses" />
     <meta property="og:description"
-        content="Affordable, hand-coded websites for small local businesses in the Pacific Northwest. No page builders, no bloat — just fast, clean sites that work." />
+        content="Custom-designed, hand-coded websites for small local businesses in the Pacific Northwest, plus brand kits and copywriting. No page builders, no monthly fees." />
     <meta property="og:image" content="https://downbyriverdev.com/assets/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -26,9 +26,9 @@
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Down By The River Development — Freelance Web Design for Small Businesses" />
+    <meta name="twitter:title" content="Down By The River Development — Web Design, Development &amp; Branding for Small Businesses" />
     <meta name="twitter:description"
-        content="Affordable, hand-coded websites for small local businesses in the Pacific Northwest. No page builders, no bloat — just fast, clean sites that work." />
+        content="Custom-designed, hand-coded websites for small local businesses in the Pacific Northwest, plus brand kits and copywriting. No page builders, no monthly fees." />
     <meta name="twitter:image" content="https://downbyriverdev.com/assets/og.png" />
 
     <!-- Favicon -->
@@ -45,11 +45,24 @@
   "url": "https://downbyriverdev.com",
   "logo": "https://downbyriverdev.com/assets/logo-transparent.png",
   "image": "https://downbyriverdev.com/assets/og.png",
-  "description": "Freelance web design and development for small local businesses. Hand-coded, fast, and affordable.",
+  "description": "Freelance web designer and developer for small local businesses: custom website design, hand-coded development, brand kits and copywriting. One-time cost, no monthly fees.",
   "founder": {
     "@type": "Person",
     "name": "Michael Kaffel",
+    "jobTitle": "Web Designer & Developer",
     "url": "https://michaelkaffel.com"
+  },
+  "knowsAbout": ["Web design", "Web development", "Branding", "Copywriting", "Responsive design", "Website maintenance"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website design" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website development" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Brand kits" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Copywriting" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web admin and maintenance" } }
+    ]
   },
   "areaServed": {
     "@type": "GeoCircle",
@@ -62,7 +75,7 @@
   },
   "contactPoint": {
     "@type": "ContactPoint",
-    "email": "michael@downbyriverdev.com",
+    "email": "mk@downbyriverdev.com",
     "contactType": "customer support"
   },
   "sameAs": [
@@ -71,14 +84,7 @@
 }
 </script>
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-731KL02RXE"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'G-731KL02RXE');
-    </script>
+    <!-- Google Analytics loads only after the visitor accepts cookies (see script.js) -->
 
     <link rel="preload" as="image" href="/assets/hero-image.webp" fetchpriority="high">
 
@@ -90,18 +96,19 @@
     <!-- NAV -->
     <nav id="nav">
         <div class="inner">
-            <div class="nav-logo-block">
+            <a href="#home" class="nav-logo-block">
                 <picture>
                     <source srcset="/assets/logo-transparent.webp" type="image/webp">
-                    <img src="/assets/logo-transparent.png" width="50" alt="Down By The River Dev logo" />
+                    <img src="/assets/logo-transparent.png" width="50" alt="" />
                 </picture>
                 <span class="nav-logo">Down By The River Dev</span>
-            </div>
+            </a>
             <button class="hamburger" aria-label="Open menu" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
             <div class="nav-links">
                 <a href="#services">Services</a>
+                <a href="#brand">Brand &amp; Copy</a>
                 <a href="#about">About</a>
                 <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
             </div>
@@ -140,7 +147,7 @@
             </div>
             <h2>A website made by you,<em> by me</em></h2>
             <p class="section-sub">
-                Contact forms, booking, hosting — low to no cost versions exist for all of it. No per-feature fees or
+                Contact forms, booking, hosting — low- to no-cost versions exist for all of it. No per-feature fees or
                 time lost to your website. After launch, handle as much or as little of your site as you want and I'm
                 here for the rest.
             </p>
@@ -158,9 +165,11 @@
                             Save money with your own custom website
                         </h3>
                     </div>
-                    <p class="wix-lede"><strong>Three years of wix/wordpress/square platform fees adds up to $600-$1,500+ and you still owe
-                            next year <em>while doing all the work yourself</em>.</strong> A custom Tier 1 can be less
-                        money and headache.</p>
+                    <p class="wix-lede">Three years of Wix or Squarespace fees add up to
+                        <strong>$600-$1,500+</strong>, and you still owe next year while doing all the work yourself.
+                        <strong>If you have a basic brand kit and a site design you like, a custom Tier 1 can cost less
+                            and save the headache.</strong> Missing either? <a href="#brand" class="wix-link">Add the pieces you
+                            need.</a></p>
                     <div class="wix-compare">
                         <div class="wix-col">
                             <p class="wix-col-label">Wix / Squarespace <em>(3 yrs)</em></p>
@@ -184,7 +193,9 @@
                     </div>
                     <p class="wix-close">
                         <strong>Already have a site?</strong>
-                        <a href="#contact">Ask about moving platforms or a simple takeover.</a>
+                        <br />
+                        <a href="#web-admin">Ask about moving platforms or a simple takeover.</a>
+                    </p>
                 </div>
             </div>
 
@@ -207,8 +218,8 @@
                         <li>Hosted &amp; deployed</li>
                         <li>1 round of revisions</li>
                     </ul>
-                    <p class="tier-footnote">* Single-page version with all the above included — $500</p>
-                    <a href="#contact" class="btn btn-secondary btn-sm">Get started →</a>
+                    <p class="tier-footnote">* <strong>$500</strong> single-page version with all the above included, <a href="https://mtnmedmassage.com" target="_blank" rel="noreferrer" class="tier-footnote-link">like this site</a></p>
+                    <a href="https://pinkponycafe.com" target="_blank" rel="noreferrer" class="btn btn-secondary btn-sm">See an example</a>
                 </div>
 
                 <div class="tier-card">
@@ -228,7 +239,7 @@
                         <li>2 rounds of revisions</li>
                         <li>30-day post-launch support</li>
                     </ul>
-                    <a href="#contact" class="btn btn-secondary btn-sm">Get started →</a>
+                    <a href="https://owlchrysalismedicine.com" target="_blank" rel="noreferrer" class="btn btn-secondary btn-sm">See an example</a>
                 </div>
 
                 <div class="tier-card">
@@ -248,12 +259,15 @@
                         <li>3 rounds of revisions</li>
                         <li>60-day post-launch support</li>
                     </ul>
-                    <a href="#contact" class="btn btn-secondary btn-sm">Get started →</a>
+                    <a href="https://where-was-that.com" target="_blank" rel="noreferrer" class="btn btn-secondary btn-sm">See an example</a>
                 </div>
 
             </div>
 
-            <div class="admin-card">
+            <p class="tiers-cta">Not sure which fits? <a href="#contact">Let's talk, figure out what you need, and get you
+                    a quote →</a></p>
+
+            <div class="admin-card" id="web-admin">
                 <div class="admin-header">
                     <div>
                         <p class="admin-title">Web Admin Services</p>
@@ -261,7 +275,7 @@
                             have. No monthly commitment, just hourly when you need it.</p>
                     </div>
                     <div class="admin-price-block">
-                        <p class="admin-price"><span class="admin-price-from">from</span> $40/hr</p>
+                        <p class="admin-price"><span class="admin-price-from">from</span> $45/hr</p>
                         <p class="admin-price-sub">Based on<br />site complexity</p>
                     </div>
                 </div>
@@ -275,9 +289,114 @@
                 <a href="#contact" class="btn btn-secondary btn-sm admin-btn btn-block">Ask about web admin →</a>
             </div>
 
+        </div>
+    </section>
+
+    <!-- BRAND, DESIGN & COPY -->
+    <section id="brand" class="section">
+        <div class="inner">
+            <div class="eyebrow">
+                <div class="eyebrow-rule"></div><span>Brand, Design &amp; Copy</span>
+            </div>
+            <h2>Look and sound like<em> your business</em></h2>
+            <p class="section-sub">
+                Have a logo, even a rough one, but not much to go with it? I'll build out what your site needs so it
+                looks and sounds like your business from day one.
+            </p>
+
+            <div class="brand-req">
+                <p><strong>You'll need a primary logo to get started.</strong> It doesn't have to be final. I don't
+                    design primary logos from scratch.</p>
+            </div>
+
+            <h3 class="brand-group-title">Brand kit</h3>
+            <div class="tiers-grid">
+
+                <div class="tier-card">
+                    <p class="tier-name">Brand Basics</p>
+                    <p class="tier-ideal"><em>Ideal for a finished logo that needs a system around it.</em></p>
+                    <p class="tier-price">$275</p>
+                    <hr class="tier-divider" />
+                    <ul class="tier-list">
+                        <li>Secondary &amp; tertiary logos</li>
+                        <li>Color palette</li>
+                        <li>Font pairing</li>
+                    </ul>
+                </div>
+
+                <div class="tier-card">
+                    <p class="tier-name">Launch Kit</p>
+                    <p class="tier-ideal"><em>Ideal for a finished logo and little else.</em></p>
+                    <p class="tier-price">$400</p>
+                    <hr class="tier-divider" />
+                    <ul class="tier-list">
+                        <li>Everything in Brand Basics</li>
+                        <li>Brand-focused images</li>
+                    </ul>
+                </div>
+
+                <div class="tier-card">
+                    <p class="tier-name">Logo Finish + Launch Kit</p>
+                    <p class="tier-ideal"><em>Ideal for a draft or rough logo.</em></p>
+                    <p class="tier-price">$550</p>
+                    <hr class="tier-divider" />
+                    <ul class="tier-list">
+                        <li>Everything in Launch Kit</li>
+                        <li>Finishing your primary logo</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="brand-kit-cta">
+                <a href="#contact" class="btn btn-primary">Get your brand on</a>
+            </div>
+
+            <h3 class="brand-group-title">Design &amp; copywriting</h3>
+            <div class="price-table-wrap">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th scope="col"><span class="visually-hidden">Site size</span></th>
+                            <th scope="col">Design</th>
+                            <th scope="col">Copy polish <span class="price-table-sub">you draft</span></th>
+                            <th scope="col">Full copywriting</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Single page</th>
+                            <td data-label="Design">$300</td>
+                            <td data-label="Copy polish (you draft)">$175</td>
+                            <td data-label="Full copywriting">$350</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Foundation <span class="price-table-sub">3-5 pages</span></th>
+                            <td data-label="Design">$450</td>
+                            <td data-label="Copy polish (you draft)">$300</td>
+                            <td data-label="Full copywriting">$600</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Established</th>
+                            <td data-label="Design">$750</td>
+                            <td data-label="Copy polish (you draft)">$500</td>
+                            <td data-label="Full copywriting">$900</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Custom application</th>
+                            <td data-label="Design"><span><span class="price-from">from</span> $1,200</span></td>
+                            <td data-label="Copy polish (you draft)" class="price-quoted">Quoted</td>
+                            <td data-label="Full copywriting" class="price-quoted">Quoted</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
             <div class="info-note">
                 <span aria-hidden="true">i</span>
-                All projects start with a free consultation. 33% deposit due before work begins.
+                Web build prices assume your logo, colors, images and text are ready. If they aren't, add the pieces you
+                need. Brand, design and copy work includes 2 rounds of revisions plus one good-faith round, then $45/hr.
+                Paid fonts and stock images are billed separately.
             </div>
         </div>
     </section>
@@ -297,13 +416,15 @@
                 </div>
                 <h2 class="about-h2">Hi, I'm Michael —<br />the whole team.</h2>
                 <div class="about-text">
-                    <p>Down By The River Dev is just me, a developer based in Port Angeles who
-                        builds websites for small businesses and manages them after launch. No
+                    <p>Down By The River Dev is just me, a designer and developer based in Port Angeles. I round
+                        out brands, then design, build, and manage websites for small businesses. No
                         account managers, no AI customer service, no wondering who to call when
                         something breaks. You get my number.</p>
-                    <p>My background is in QA and web management — finding what's broken before anyone else does and
-                        keeping sites running after launch. That's how I approach every build: clean code, tested across
-                        devices, and launched only when it's ready.
+                    <p>My background is in graphic and web design, web management and QA — turning a company's brand
+                        into graphics and pages, keeping sites running after launch, and finding what's broken before
+                        anyone else does.
+                        That's how I approach every build: thoughtful design, clean code, tested across devices, and
+                        launched only when it's ready.
                     </p>
                     <blockquote>
                         Most people dread dealing with their website. It doesn't have to be that way.
@@ -332,18 +453,18 @@
                     <ol class="expect-list">
                         <li><span class="expect-num">01</span>Tell me about your business and needs</li>
                         <li><span class="expect-num">02</span>Establish scope and direction</li>
-                        <li><span class="expect-num">03</span>Work out time-frame and pricing</li>
+                        <li><span class="expect-num">03</span>Work out timeframe and pricing</li>
                         <li><span class="expect-num">04</span>If it's a fit, we start building</li>
                     </ol>
                 </div>
                 <div class="contact-right">
                     <div class="cta-block">
                         <p class="cta-block-tag">Free consultation</p>
-                        <p class="cta-block-h">Book a 30-minute call</p>
-                        <p class="cta-block-sub">Pick a time that works for you. We'll meet over video or phone —
+                        <p class="cta-block-h">Book a 30-minute talk</p>
+                        <p class="cta-block-sub">Pick a time that works for you. We can meet at your business or over video/phone —
                             whichever you
                             prefer.</p>
-                        <a href="https://cal.com/downbyriverdev/30min" target="_blank" rel="noreferrer"
+                        <a id="book" href="https://cal.com/downbyriverdev/30min" data-cal-popup="downbyriverdev/30min" target="_blank" rel="noreferrer"
                             class="btn btn-primary btn-block">Choose a time →</a>
                         <div class="divider-row">
                             <div class="divider-line"></div>
@@ -365,9 +486,94 @@
                 <p class="footer-sub"><a href="https://michaelkaffel.com" target="_blank" rel="noreferrer"
                         class="footer-portfolio-link">Michael Kaffel</a> · Port Angeles, WA</p>
             </div>
-            <p class="footer-copy">© 2026 Down By The River Development</p>
+            <div class="footer-right">
+                <p class="footer-legal">
+                    <a href="#privacy">Privacy &amp; Accessibility</a>
+                    <!-- reopens the cookie banner; script.js un-hides it (needs JS) -->
+                    <span hidden data-cookie-settings-wrap> · <button type="button" class="cookie-settings"
+                            data-cookie-settings>Cookie settings</button></span>
+                </p>
+                <p class="footer-copy">© 2026 Down By The River Development</p>
+            </div>
         </div>
     </footer>
+
+    <!-- COOKIE CONSENT: Google Analytics never loads until Accept -->
+    <div class="cookie-banner" role="region" aria-label="Cookie consent" hidden data-cookie-banner>
+        <p>
+            I use cookies (via Google Analytics) to understand how visitors use this site. See
+            <a href="#privacy">Privacy &amp; Accessibility</a> for details.
+        </p>
+        <div class="cookie-actions">
+            <button type="button" class="btn btn-sm cookie-decline" data-consent="declined">Decline</button>
+            <button type="button" class="btn btn-sm btn-primary cookie-accept" data-consent="accepted">Accept</button>
+        </div>
+    </div>
+
+    <!-- PRIVACY & ACCESSIBILITY: native <dialog>, opened by any link to #privacy.
+         Copy drafted 2026-12-15 from how the site works (Cloudflare hosting + email
+         routing, Cal.com booking, consent-gated GA). Not legal advice. If a service is
+         added or removed, update this copy and the date. -->
+    <dialog id="privacy" class="modal" aria-labelledby="privacy-title">
+        <div class="modal-header">
+            <h2 id="privacy-title">Privacy &amp; Accessibility</h2>
+            <button type="button" class="modal-close" aria-label="Close" data-close>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M6 6l12 12M18 6 6 18" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="modal-body">
+            <p class="modal-updated">Last updated: December 15, 2026</p>
+
+            <h3>Privacy</h3>
+            <p>This site collects as little as possible, and I never sell your information or use it for
+                advertising.</p>
+            <ul>
+                <li>
+                    <strong>Booking.</strong> Consultations are booked through
+                    <a href="https://cal.com/privacy" target="_blank" rel="noreferrer">Cal.com<span
+                            class="visually-hidden"> (opens in a new tab)</span></a>. The booking calendar
+                    loads from Cal.com, and the details you enter there (such as your name, email and
+                    appointment time) go to Cal.com and to me, so I can schedule and confirm our talk.
+                </li>
+                <li>
+                    <strong>Analytics, only if you accept.</strong> With your permission, the site uses
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google
+                        Analytics<span class="visually-hidden"> (opens in a new tab)</span></a> to see how
+                    visitors use it: pages viewed, approximate location, and device type. It only loads if
+                    you click Accept on the cookie banner, and it sets cookies to tell visits apart. You can
+                    change your choice at any time with "Cookie settings" at the bottom of the page. Your
+                    choice itself is saved in your browser so the banner doesn't keep asking.
+                </li>
+                <li>
+                    <strong>Email.</strong> If you email me, I keep the message and your email address so I
+                    can reply.
+                </li>
+                <li>
+                    <strong>Hosting.</strong> The site is hosted on Cloudflare, which processes basic
+                    technical information such as your IP address to deliver pages and protect the site.
+                </li>
+            </ul>
+            <p>
+                To see, correct or delete the information I hold about you, email
+                <a href="mailto:mk@downbyriverdev.com?subject=Privacy%20request">mk@downbyriverdev.com</a>.
+            </p>
+
+            <h3>Accessibility</h3>
+            <p>
+                I want everyone to be able to use this site. It aims to meet the Web Content Accessibility
+                Guidelines (WCAG) 2.2 at level AA: readable color contrast, full keyboard navigation, and
+                screen reader support.
+            </p>
+            <p>
+                If anything is hard to use, please let me know at
+                <a href="mailto:mk@downbyriverdev.com?subject=Accessibility">mk@downbyriverdev.com</a>
+                and I'll fix it or help you another way.
+            </p>
+        </div>
+    </dialog>
 
     <script src="script.js"></script>
 </body>

@@ -53,7 +53,7 @@ No install required. Open with any static server
 ## Integrations
 
 - **Booking:** [cal.com/downbyriverdev/30min](https://cal.com/downbyriverdev/30min)
-- **Contact:** michael@downbyriverdev.com
+- **Contact:** mk@downbyriverdev.com
 - **Portfolio:** [michaelkaffel.com](https://michaelkaffel.com)
 
 ---
